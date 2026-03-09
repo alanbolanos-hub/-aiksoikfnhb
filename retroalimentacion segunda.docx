@@ -1,0 +1,59 @@
+-- Alan Bolaños
+-- mostramos todas las filas con un select
+select * from sakila.actor;
+
+-- Alan Bolaños
+-- seleccionamos cada una de las filas con un select
+select actor_id, first_name,
+last_name, last_update from 
+sakila.actor;
+
+-- Alan Bolaños
+-- as se utiliza para poder cambiarle el nombre a las filas
+select actor_id, first_name as
+nombre, last_name as apellido, last_update 
+as Actualizada from sakila.actor;
+
+-- Alan Bolaños
+-- seleccionamos
+select * from sakila.city;
+
+-- Alan Bolaños
+-- seleccionamos
+select * from customer;
+
+-- Alan Bolaños
+-- usando la clausula distinct
+select distinct (store_id) from customer;
+
+-- Alan Bolaños
+-- escojemos que quite los valores repetidos
+select distinct customer_id from payment;
+
+-- Alan Bolaños
+-- escojemos que quite los valores repetidos
+select distinct staff_id from payment;
+
+-- Alan Bolaños
+-- Ordenamos de manera decendente
+select * from country order by country DESC;
+
+-- Alan Bolaños
+-- Ordenamos de manera ascendente
+select * from country order by country ASC;
+
+-- Alan Bolaños
+-- Ordenamos de manera Ascendente
+select * from customer order by first_name, last_name, email ASC;
+
+-- Alan Bolaños
+-- Ordenamos de manera decendente
+select * from customer order by first_name DESC;
+
+-- Alan Bolaños
+-- Ordenamos de manera decendente
+select * from customer order by last_name DESC;
+
+-- Alan Bolaños
+-- Ordenamos de manera decendente
+select * from customer order by email DESC;
